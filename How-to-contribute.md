@@ -29,7 +29,7 @@
 6. Go back to the root of your project directory and preview your changes:
 
    ```shell
-   jekyll serve
+   bundle exec jekyll serve
    ```
 
 7. Once you're done writing your post, commit your changes to the `master` branch then push your updates:
